@@ -1,5 +1,28 @@
 ## Hi there 👋
 
-Science Goal 1:Understand how the high-latitude I/T system respondsto variable solar wind/ magnetosphere forcing.
+Welcome to the GDC-Trailblazer software repository.
+GDC-Trailblazer is a NASA mission to study Earth's coupled Ionosphere/Thermosphere (IT) System.
+Geospace is a complex system of systems driven by the sun, the solar wind/magnetosphere interactions, and lower atmosphere. Ionized plasma and the neutral atmosphere are entangled on multiple spatial (small to global) and temporal (second to minutes to hours/days) scales. GDC Trailblazer will begin to provide the  scientific understating of key physical processes that will enable predictive capabilities.
 
-Science Goal 2:Understand how internal processes in the global I/
+It has two science goals
+
+1. Understand how the high-latitude Ionosphere/Thermosphere system responds to variable solar wind and magnetosphere forcing.
+2. Understand how internal processes in the global Ionosphere/Thermosphere system redistribute mass, momentum, and energy.
+
+It will host multiple instruments that will provide measurements of physical parameters such as electric and magnetic field, plasma density, ion composition and temperature, electron temperature, neutral composition and density, horizontal and vertical wind speeds.
+
+GDC-Trailblazer is planned to launch in December 2027.
+
+### Data
+
+Data will be made available on the NASA SPDF.
+
+### Acknowledgements
+This project would like to acknowledge the following projects 
+* the [Space Weather Science Operation Center](https://swxsoc.github.io)
+* [SunPy](https://sunpy.org)
+* [AstroPy](https://astropy.org)
+* [CCSDSPy](https://ccsdspy.org/)
+
+
+
