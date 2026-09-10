@@ -13,6 +13,8 @@ It will host multiple instruments that will provide measurements of physical par
 
 GDC-Trailblazer is planned to launch in December 2027.
 
+For more information see the [talk](https://nasa-ext.box.com/s/jdrco73w0o07dj8tmgofvdgtuto1entf) presented at the [2026 HelioTech and Orbital Symposium](https://hesto.smce.nasa.gov/heliotech2026/).
+
 ### Data
 
 Data will be made available on the NASA SPDF.
